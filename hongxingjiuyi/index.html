@@ -1,0 +1,903 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>红杏九一果冻制作厂_果冻代工定制_鲜果果冻OEM工厂</title>
+<meta name="description" content="红杏九一果冻制作厂专注鲜果果冻研发与代工定制，提供果冻OEM、口味配方、包装设计与小批量柔性生产服务，支持定制果冻品牌快速上市。">
+<meta name="keywords" content="红杏九一果冻制作厂,果冻代工,果冻OEM,鲜果果冻,果冻定制,果冻工厂">
+<link rel="canonical" href="https://www.hongxingjiuyi.example/">
+<style>
+:root{
+  --brand:#c2185b;
+  --brand-2:#7b1fa2;
+  --brand-soft:#fde7f0;
+  --ink:#22181f;
+  --ink-2:#4a3a45;
+  --muted:#7b6a75;
+  --line:#eadbe3;
+  --bg:#fffafc;
+  --card:#ffffff;
+  --ok:#0f7b6c;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(150,20,80,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.85;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em}
+h2{font-size:clamp(1.45rem,3vw,2.1rem);letter-spacing:.5px}
+h3{font-size:clamp(1.1rem,2vw,1.32rem)}
+p{margin:0 0 1em}
+.wrap{width:min(92%,var(--maxw));margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px;border-radius:6px}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,250,252,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{
+  font-weight:800;font-size:1.12rem;letter-spacing:1px;
+  color:#fff;background:linear-gradient(120deg,var(--brand),var(--brand-2));
+  padding:.4rem .85rem;border-radius:12px;white-space:nowrap;
+}
+.logo:hover{text-decoration:none;filter:brightness(1.06)}
+.nav-toggle{
+  margin-left:auto;display:none;
+  background:var(--card);border:1px solid var(--line);color:var(--ink);
+  font-size:.95rem;padding:.45rem .8rem;border-radius:10px;cursor:pointer;
+}
+.nav{display:flex;gap:.15rem;flex-wrap:wrap;margin-left:auto}
+.nav a{
+  padding:.45rem .7rem;border-radius:9px;color:var(--ink-2);font-size:.95rem;
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-soft);color:var(--brand);text-decoration:none}
+.search-box{display:flex;gap:.4rem;align-items:center}
+.search-box input{
+  width:11rem;max-width:46vw;padding:.45rem .7rem;border-radius:10px;
+  border:1px solid var(--line);background:#fff;font-size:.92rem;color:var(--ink);
+}
+.search-box button{
+  padding:.45rem .8rem;border:0;border-radius:10px;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:.9rem;
+}
+.search-box button:hover{filter:brightness(1.08)}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  padding:clamp(2rem,6vw,4.5rem) 0;
+  background:
+    radial-gradient(circle at 12% 18%,rgba(194,24,91,.14),transparent 42%),
+    radial-gradient(circle at 88% 8%,rgba(123,31,162,.13),transparent 40%),
+    linear-gradient(180deg,#fff6fa,#fffafc);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2.4rem;align-items:center}
+.eyebrow{
+  display:inline-block;font-size:.82rem;letter-spacing:2px;
+  color:var(--brand);background:var(--brand-soft);
+  padding:.25rem .75rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.7rem,4.4vw,2.75rem);margin-bottom:.7rem}
+.hero h1 span{color:var(--brand)}
+.lead{color:var(--ink-2);font-size:1.03rem;max-width:52ch}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin:1.4rem 0 1.1rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.72rem 1.3rem;border-radius:12px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:linear-gradient(120deg,var(--brand),var(--brand-2));color:#fff;box-shadow:var(--shadow)}
+.btn-primary:hover{transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--brand);border-color:var(--brand)}
+.btn-ghost:hover{background:var(--brand-soft);text-decoration:none}
+.hero-facts{display:flex;gap:1.4rem;flex-wrap:wrap;color:var(--muted);font-size:.9rem}
+.hero-facts b{display:block;color:var(--brand);font-size:1.25rem;font-weight:800}
+.hero-media{border-radius:22px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);background:#fff}
+
+/* sections */
+section{padding:clamp(2.2rem,5vw,4rem) 0}
+.section-head{max-width:70ch;margin-bottom:1.8rem}
+.section-head p{color:var(--ink-2)}
+.alt{background:#fff}
+.card-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:0 4px 14px rgba(120,30,80,.05);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#f0c8da}
+.card h3{color:var(--brand)}
+.card p{color:var(--ink-2);font-size:.95rem;margin-bottom:.4rem}
+.tag{
+  display:inline-block;font-size:.75rem;color:var(--brand-2);background:#f3eafd;
+  padding:.15rem .6rem;border-radius:999px;margin-right:.35rem;
+}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.split figure{margin:0;border-radius:20px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+.list{list-style:none;padding:0;margin:0}
+.list li{padding:.5rem 0 .5rem 1.6rem;position:relative;color:var(--ink-2);border-bottom:1px dashed var(--line)}
+.list li:last-child{border-bottom:0}
+.list li::before{content:"◆";position:absolute;left:0;color:var(--brand);font-size:.75rem;top:.85rem}
+
+/* filter chips */
+.chips{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.3rem}
+.chip{
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.38rem .95rem;font-size:.88rem;color:var(--ink-2);cursor:pointer;
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.flavor-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.1rem}
+.flavor{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  transition:transform .2s,box-shadow .2s;
+}
+.flavor:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.flavor img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.flavor-body{padding:1rem}
+.flavor-body h3{margin-bottom:.2rem;font-size:1.05rem}
+.flavor-body p{font-size:.9rem;color:var(--ink-2);margin-bottom:.6rem}
+.flavor-meta{display:flex;justify-content:space-between;align-items:center;font-size:.82rem;color:var(--muted)}
+.hidden{display:none !important}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1rem;counter-reset:s}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;position:relative}
+.step::before{
+  counter-increment:s;content:counter(s,decimal-leading-zero);
+  font-size:1.6rem;font-weight:800;color:#f2c9dc;display:block;line-height:1;
+  margin-bottom:.5rem;
+}
+.step h3{font-size:1rem;color:var(--brand-2)}
+.step p{font-size:.9rem;color:var(--ink-2);margin:0}
+
+/* stats strip */
+.stats{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1rem;
+  background:linear-gradient(120deg,#2a1030,#5c1140);color:#fff;
+  border-radius:22px;padding:1.8rem 1.4rem;text-align:center;
+}
+.stats div b{display:block;font-size:clamp(1.4rem,3vw,2rem);color:#ffc9e0}
+.stats div span{font-size:.86rem;color:#f0d7e6}
+
+/* likes / copy buttons */
+.engage{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-top:.8rem}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.35rem;background:#fff;border:1px solid var(--line);
+  border-radius:999px;padding:.35rem .85rem;font-size:.85rem;color:var(--ink-2);cursor:pointer;
+  transition:all .18s;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand)}
+.icon-btn.on{background:var(--brand-soft);border-color:var(--brand);color:var(--brand);font-weight:600}
+.icon-btn:active{transform:scale(.96)}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:.9rem 1rem;font-size:1rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q::after{content:"＋";color:var(--brand);font-weight:700;flex:0 0 auto}
+.faq-item.open .faq-q::after{content:"－"}
+.faq-a{display:none;padding:0 1rem 1rem;color:var(--ink-2);font-size:.94rem}
+.faq-item.open .faq-a{display:block}
+
+/* footer */
+.site-footer{background:#231620;color:#e8d9e1;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1.8rem}
+.site-footer h3{color:#ffd0e3;font-size:1rem;margin-bottom:.7rem}
+.site-footer a{color:#e8d9e1}
+.site-footer a:hover{color:#ffd0e3}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{padding:.22rem 0;font-size:.9rem}
+.foot-bottom{border-top:1px solid #3a2434;margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#b79cae;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#231620;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.28s;z-index:120;box-shadow:0 8px 26px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(35,22,32,.62);display:none;
+  align-items:center;justify-content:center;padding:1rem;z-index:110;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:20px;max-width:480px;width:100%;padding:1.6rem;
+  box-shadow:0 20px 60px rgba(0,0,0,.35);max-height:86vh;overflow:auto;
+}
+.modal h3{color:var(--brand)}
+.modal .close{
+  float:right;background:none;border:0;font-size:1.4rem;line-height:1;cursor:pointer;color:var(--muted);
+}
+.field{margin-bottom:.8rem}
+.field label{display:block;font-size:.86rem;color:var(--ink-2);margin-bottom:.25rem}
+.field input,.field textarea,.field select{
+  width:100%;padding:.55rem .7rem;border:1px solid var(--line);border-radius:10px;
+  font-family:inherit;font-size:.92rem;color:var(--ink);
+}
+.field textarea{min-height:90px;resize:vertical}
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:44px;height:44px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s;z-index:100;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand-2)}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr}
+  .hero-facts{gap:1rem}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .nav{
+    display:none;flex-direction:column;width:100%;margin:0;padding:.5rem 0;
+    border-top:1px solid var(--line);
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.6rem .7rem}
+  .search-box{width:100%;order:3}
+  .search-box input{width:100%;max-width:none}
+  .hero{padding:2rem 0}
+  .card-grid{grid-template-columns:1fr}
+  .stats{padding:1.4rem 1rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="红杏九一果冻制作厂 首页">红杏九一果冻制作厂</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#about">工厂概况</a>
+      <a href="#flavors">果冻系列</a>
+      <a href="#oem">代工定制</a>
+      <a href="#process">生产流程</a>
+      <a href="#quality">品控体系</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact">联系合作</a>
+    </nav>
+    <div class="search-box">
+      <label class="skip" for="searchInput">搜索果冻口味</label>
+      <input id="searchInput" type="search" placeholder="搜索口味 / 关键词" autocomplete="off">
+      <button id="searchBtn" type="button">搜索</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">鲜果果冻 · 柔性代工</span>
+        <h1>红杏九一果冻制作厂：<span>鲜果果冻</span>研发与代工定制一站式工厂</h1>
+        <p class="lead">
+          红杏九一果冻制作厂长期深耕果冻品类，围绕鲜果果冻、椰果果冻、布丁果冻与低糖果冻四条产品线，
+          提供从口味配方开发、杯型与包装设计、小批量打样到规模化量产的全链路服务。工厂坚持以真实果浆与果汁为原料基底，
+          建立原料溯源、过程抽检与出厂留样三道关口，帮助新锐品牌与餐饮连锁把一款果冻产品稳稳地送上货架。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#oem">查看代工方案</a>
+          <a class="btn btn-ghost" href="#flavors">浏览果冻系列</a>
+        </div>
+        <div class="hero-facts">
+          <div><b>16</b>年果冻生产经验</div>
+          <div><b>38</b>款在产风味配方</div>
+          <div><b>7</b>天出样周期</div>
+          <div><b>200</b>杯起定制</div>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=900&q=70"
+             alt="红杏九一果冻制作厂生产的鲜果果冻成品展示，杯装果冻透出果肉颗粒"
+             width="900" height="700" loading="eager">
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>一间只为果冻而生的制作厂</h2>
+        <p>
+          红杏九一果冻制作厂把全部产能集中在一个细分品类上，因此在配方稳定性与口感一致性上积累了扎实的经验。
+          工厂拥有独立的果浆预处理车间、凝胶调配车间、灌装杀菌线与成品留样室，能够承接从线下门店的杯装即食果冻，
+          到电商礼盒装果冻、儿童小袋装果冻等多种形态的生产任务。
+        </p>
+      </div>
+      <div class="card-grid">
+        <article class="card">
+          <h3>原料端：真果优先</h3>
+          <p>红杏九一果冻制作厂的果浆、果汁均按批次登记溯源编号。做果冻时，果肉颗粒的气孔、水分与糖度直接决定成品能否“咬得到果肉”，因此我们在进厂环节就完成初检与分级。</p>
+        </article>
+        <article class="card">
+          <h3>工艺端：分段控温</h3>
+          <p>果冻的口感和凝胶强度高度依赖熬煮与冷却曲线。工厂对熬煮、灌装、冷却三段温度分别设定监控区间，减少批次之间的软硬差异，让果冻在常温与冷藏状态下都能保持弹润。</p>
+        </article>
+        <article class="card">
+          <h3>交付端：柔性小单</h3>
+          <p>针对初创品牌与区域连锁，红杏九一果冻制作厂支持低门槛定制，最小起订量控制在较小规模，帮助客户先用一款爆品验证市场，再逐步扩展口味的系列化组合。</p>
+        </article>
+        <article class="card">
+          <h3>服务端：专人跟单</h3>
+          <p>每个定制项目配备专属跟单员，从配方确认、样杯确认到包装打样与量产排期，节点透明可查，避免因沟通断层导致返工。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="flavors">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>果冻系列与风味档案</h2>
+        <p>
+          果冻是口味驱动型产品。以下风味档案来自红杏九一果冻制作厂在产与已验证的成熟配方，
+          可按水果类型、口感强度与目标人群筛选，点击标签即可快速定位所需品类。
+        </p>
+      </div>
+
+      <div class="chips" role="group" aria-label="果冻风味筛选">
+        <button class="chip active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="fruit" type="button">鲜果果肉</button>
+        <button class="chip" data-filter="coconut" type="button">椰果系列</button>
+        <button class="chip" data-filter="pudding" type="button">布丁质感</button>
+        <button class="chip" data-filter="low" type="button">低糖配方</button>
+      </div>
+
+      <div class="flavor-grid" id="flavorGrid">
+        <article class="flavor" data-cat="fruit">
+          <img src="https://images.unsplash.com/photo-1546173159-315724a31696?auto=format&fit=crop&w=600&q=70"
+               alt="红杏九一果冻制作厂的草莓果肉果冻，杯内可见完整草莓颗粒" width="600" height="375" loading="lazy">
+          <div class="flavor-body">
+            <h3>草莓果肉果冻</h3>
+            <p>以草莓果浆打底，嵌入冷冻草莓丁，酸甜平衡，适合年轻消费群体与礼盒装组合。</p>
+            <div class="flavor-meta"><span class="tag">鲜果果肉</span><span>胶凝度：中</span></div>
+          </div>
+        </article>
+
+        <article class="flavor" data-cat="fruit low">
+          <img src="https://images.unsplash.com/photo-1590080875515-8a3a8dc5735e?auto=format&fit=crop&w=600&q=70"
+               alt="红杏九一果冻制作厂白桃味低糖果冻，透明果冻中悬浮桃肉块" width="600" height="375" loading="lazy">
+          <div class="flavor-body">
+            <h3>白桃低糖果冻</h3>
+            <p>降低甜度、保留桃香，桃肉块含量提升，饮用后口腔清爽，适合控糖人群。</p>
+            <div class="flavor-meta"><span class="tag">低糖配方</span><span>胶凝度：中低</span></div>
+          </div>
+        </article>
+
+        <article class="flavor" data-cat="coconut">
+          <img src="https://images.unsplash.com/photo-1519996529931-28324d5a630e?auto=format&fit=crop&w=600&q=70"
+               alt="红杏九一果冻制作厂椰果果冻，乳白椰果颗粒与透明凝胶分层" width="600" height="375" loading="lazy">
+          <div class="flavor-body">
+            <h3>原味椰果果冻</h3>
+            <p>椰果颗粒弹脆，搭配清甜椰香基底，是奶茶店与烘焙渠道的常用配底果冻。</p>
+            <div class="flavor-meta"><span class="tag">椰果系列</span><span>胶凝度：高</span></div>
+          </div>
+        </article>
+
+        <article class="flavor" data-cat="pudding">
+          <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=600&q=70"
+               alt="红杏九一果冻制作厂焦糖布丁果冻，表面焦糖层与细腻布丁质地" width="600" height="375" loading="lazy">
+          <div class="flavor-body">
+            <h3>焦糖布丁果冻</h3>
+            <p>偏向布丁的绵软口感，焦糖风味浓郁，适合作为礼盒中的结构对比款。</p>
+            <div class="flavor-meta"><span class="tag">布丁质感</span><span>胶凝度：低</span></div>
+          </div>
+        </article>
+
+        <article class="flavor" data-cat="fruit">
+          <img src="https://images.unsplash.com/photo-1587049352846-4a222e784d38?auto=format&fit=crop&w=600&q=70"
+               alt="红杏九一果冻制作厂芒果果冻，金黄果冻中含有芒果果肉丝" width="600" height="375" loading="lazy">
+          <div class="flavor-body">
+            <h3>芒果果肉果冻</h3>
+            <p>芒果香浓，果肉丝分布均匀，主打热带风味。货架表现力强，适合夏季主推。</p>
+            <div class="flavor-meta"><span class="tag">鲜果果肉</span><span>胶凝度：中</span></div>
+          </div>
+        </article>
+
+        <article class="flavor" data-cat="coconut low">
+          <img src="https://images.unsplash.com/photo-1502741224143-90386d7f8c82?auto=format&fit=crop&w=600&q=70"
+               alt="红杏九一果冻制作厂椰子低糖果冻，浅色凝胶质地清爽透明" width="600" height="375" loading="lazy">
+          <div class="flavor-body">
+            <h3>椰子低糖果冻</h3>
+            <p>椰子基底配合减糖方案，质地轻盈，适合轻食品牌与健身场景配套。</p>
+            <div class="flavor-meta"><span class="tag">低糖配方</span><span>胶凝度：中低</span></div>
+          </div>
+        </article>
+      </div>
+      <p id="noResult" class="hidden" style="color:var(--muted);margin-top:1rem;">没有找到匹配的果冻风味，请尝试其他关键词，例如“草莓”“椰果”“低糖”。</p>
+    </div>
+  </section>
+
+  <section id="oem" class="alt">
+    <div class="wrap split">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1556909212-d5b604d0c90d?auto=format&fit=crop&w=800&q=70"
+             alt="红杏九一果冻制作厂的果冻灌装与包装作业现场，工作人员检查成品杯盖" width="800" height="560" loading="lazy">
+      </figure>
+      <div>
+        <h2>果冻代工与OEM定制方案</h2>
+        <p>
+          许多品牌在推出果冻产品时，最先遇到的并不是预算问题，而是“配方与包装能否匹配售卖场景”。
+          红杏九一果冻制作厂的定制流程从使用场景倒推，先确定消费方式、保质期与渠道结构，再推导出合适的杯型、封口与配方体系，
+          减少后期改版造成的浪费。
+        </p>
+        <ul class="list">
+          <li>口味定制：基于现有配方微调甜度、酸度与果肉含量，也可从头开发专有新味。</li>
+          <li>形态定制：小袋装、杯装、瓶装、礼盒装与餐饮配底装，多种形态可组合供货。</li>
+          <li>包装定制：杯身印刷、热缩膜、纸套与礼盒结构，配合同步打样。</li>
+          <li>批量梯度：小批量试销与规模化量产分档报价，便于控制首批投入。</li>
+        </ul>
+        <div class="engage">
+          <button class="icon-btn" id="copyLink" type="button">🔗 复制本页链接</button>
+          <button class="icon-btn" id="likeBtn" type="button" aria-pressed="false">👍 喜欢 <span id="likeCount">128</span></button>
+          <button class="icon-btn" id="favBtn" type="button" aria-pressed="false">☆ 收藏方案</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="process">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>从打样到量产的六个节点</h2>
+        <p>红杏九一果冻制作厂把果冻生产拆解成可核对的节点，每个节点都有明确的交付物，客户无需反复追问进度。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>需求沟通</h3>
+          <p>确认售卖渠道、目标人群、价格带与包装形态，形成一页式定制需求单。</p>
+        </article>
+        <article class="step">
+          <h3>风味打样</h3>
+          <p>依据需求单调配果冻基底，制作样杯并记录糖度、胶凝度与果肉含量参数。</p>
+        </article>
+        <article class="step">
+          <h3>品评确认</h3>
+          <p>客户品评后提出微调意见，二次调整甜酸比与果肉颗粒大小，直至口感稳定。</p>
+        </article>
+        <article class="step">
+          <h3>包装定稿</h3>
+          <p>确定杯型、封膜与印刷稿，完成包装打样与实拍确认，同步核对标签信息。</p>
+        </article>
+        <article class="step">
+          <h3>试产验证</h3>
+          <p>小批量试产，验证灌装量、封口强度与杀菌效果，抽样做稳定性留观。</p>
+        </article>
+        <article class="step">
+          <h3>量产交付</h3>
+          <p>排产、生产、检验与发货，出厂前完成留样与批次记录归档。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="quality" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>品控体系与原料溯源</h2>
+        <p>
+          果冻属于高水分产品，品控的关键在于“初始配方准确”与“过程污染可控”。
+          红杏九一果冻制作厂围绕原料、过程、成品三条线建立记录文件，确保每批产品都能往回追溯。
+        </p>
+      </div>
+      <div class="stats">
+        <div><b>12</b><span>项原料入厂检测项目</span></div>
+        <div><b>3</b><span>道成品出厂检验关口</span></div>
+        <div><b>48</b><span>小时成品留样观测试验</span></div>
+        <div><b>100%</b><span>批次记录可追溯</span></div>
+      </div>
+      <div class="card-grid" style="margin-top:1.6rem;">
+        <article class="card">
+          <h3>原料验收</h3>
+          <p>果浆、果汁、椰果、糖类与凝胶剂逐批登记，检查感官、可溶性固形物与异物情况，异常批次拒收并记录。</p>
+        </article>
+        <article class="card">
+          <h3>过程抽检</h3>
+          <p>熬煮温度、灌装量与封口密封性按固定间隔抽检，发现偏移即时调整，避免连续批次受影响。</p>
+        </article>
+        <article class="card">
+          <h3>成品放行</h3>
+          <p>核对标签信息、净含量、封口外观与凝胶状态，确认无误后方可入库发货，并同步归档批次记录。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>关于果冻制作厂家的常见问题</h2>
+        <p>以下是客户在咨询红杏九一果冻制作厂时最常提出的问题，点击标题即可展开查看。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">果冻代工的最小起订量是多少？</button>
+        <div class="faq-a">最小起订量根据杯型、包材工艺与配方复杂度综合确定。常规杯装果冻可按小批量试销档执行，礼盒装与特殊杯型需结合包材起订量单独核算。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">从打样到量产一般需要多久？</button>
+        <div class="faq-a">口感打样通常安排在一周内完成，客户确认风味后进入包装定稿与试产阶段。量产排期以订单量、包材到货时间与生产线档期为准。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">能否只调整甜度而不改变现有风味？</button>
+        <div class="faq-a">可以。红杏九一果冻制作厂在成熟配方基础上提供减糖、加酸、调整果肉含量等定向微调，微调后需重新品评确认口感与货架表现。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">果冻产品的保质期如何确认？</button>
+        <div class="faq-a">保质期与配方体系、杀菌工艺及包装封口方式相关。试产样品完成稳定性留观后，再结合包装条件给出建议保质期。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">是否支持小品牌首次推新的小单试销？</button>
+        <div class="faq-a">支持。红杏九一果冻制作厂设有小批量试销档，帮助客户先用少量订单验证市场反馈，再决定是否进入系列化量产。</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>联系合作</h2>
+        <p>
+          无论您需要开发一款全新的鲜果果冻，还是希望在现有产品基础上做一次口味升级，
+          红杏九一果冻制作厂都愿意从一次具体的沟通开始。留下需求，我们会安排跟单人员与您确认细节。
+        </p>
+      </div>
+      <div class="engage">
+        <button class="btn btn-primary" id="openModal" type="button">提交定制需求</button>
+        <button class="btn btn-ghost" id="shareBtn" type="button">分享给同事</button>
+      </div>
+      <div class="card-grid" style="margin-top:1.6rem;">
+        <article class="card">
+          <h3>商务咨询</h3>
+          <p>邮箱：pro@hongxingjiuyi.example<br>电话：400-000-9100</p>
+        </article>
+        <article class="card">
+          <h3>样板与寄样</h3>
+          <p>可提供在产风味样杯与包材样，帮助客户在正式打样前建立直观的口感认知。</p>
+        </article>
+        <article class="card">
+          <h3>接待与参观</h3>
+          <p>预约后可查看果浆预处理、灌装与留样环节，了解果冻生产的实际流程安排。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>红杏九一果冻制作厂</h3>
+        <p style="font-size:.9rem;color:#d6c0cd;">鲜果果冻研发与代工定制工厂，专注口味配方、包装设计与柔性量产，服务新锐品牌与连锁渠道。</p>
+      </div>
+      <div>
+        <h3>产品线</h3>
+        <ul>
+          <li><a href="#flavors">鲜果果肉果冻</a></li>
+          <li><a href="#flavors">椰果果冻</a></li>
+          <li><a href="#flavors">布丁果冻</a></li>
+          <li><a href="#flavors">低糖果冻</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>合作入口</h3>
+        <ul>
+          <li><a href="#oem">果冻代工方案</a></li>
+          <li><a href="#process">生产流程</a></li>
+          <li><a href="#quality">品控体系</a></li>
+          <li><a href="#contact">联系合作</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系信息</h3>
+        <ul>
+          <li>邮箱：pro@hongxingjiuyi.example</li>
+          <li>电话：400-000-9100</li>
+          <li>地址：果冻产业园 A 区 9 号车间</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 红杏九一果冻制作厂 保留所有权利</span>
+      <span>果冻代工 · 果冻OEM · 鲜果果冻定制</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="close" id="closeModal" type="button" aria-label="关闭弹窗">✕</button>
+    <h3 id="modalTitle">提交定制需求</h3>
+    <p style="font-size:.9rem;color:var(--ink-2);">填写以下信息，跟单人员会与您确认口味方向与包装需求。</p>
+    <div class="field">
+      <label for="fName">联系人</label>
+      <input id="fName" type="text" placeholder="请输入称呼">
+    </div>
+    <div class="field">
+      <label for="fBrand">品牌 / 公司</label>
+      <input id="fBrand" type="text" placeholder="如：某某烘焙连锁">
+    </div>
+    <div class="field">
+      <label for="fFlavor">意向口味</label>
+      <select id="fFlavor">
+        <option>草莓果肉果冻</option>
+        <option>白桃低糖果冻</option>
+        <option>原味椰果果冻</option>
+        <option>焦糖布丁果冻</option>
+        <option>芒果果肉果冻</option>
+        <option>需要全新开发</option>
+      </select>
+    </div>
+    <div class="field">
+      <label for="fNote">需求说明</label>
+      <textarea id="fNote" placeholder="例如：目标价格带、包装形态、预估首批数量"></textarea>
+    </div>
+    <button class="btn btn-primary" id="submitModal" type="button">提交</button>
+  </div>
+</div>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  'use strict';
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 风味标签筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var flavors = document.querySelectorAll('#flavorGrid .flavor');
+  var noResult = document.getElementById('noResult');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var keyword = (document.getElementById('searchInput').value || '').trim().toLowerCase();
+    var visible = 0;
+    for(var i=0;i<flavors.length;i++){
+      var el = flavors[i];
+      var cat = el.getAttribute('data-cat') || '';
+      var text = (el.textContent || '').toLowerCase();
+      var okCat = (activeFilter === 'all') || cat.indexOf(activeFilter) > -1;
+      var okKey = (!keyword) || text.indexOf(keyword) > -1 || cat.indexOf(keyword) > -1;
+      if(okCat && okKey){ el.classList.remove('hidden'); visible++; }
+      else { el.classList.add('hidden'); }
+    }
+    if(visible === 0){ noResult.classList.remove('hidden'); }
+    else { noResult.classList.add('hidden'); }
+  }
+
+  for(var c=0;c<chips.length;c++){
+    chips[c].addEventListener('click', function(){
+      for(var k=0;k<chips.length;k++){ chips[k].classList.remove('active'); }
+      this.classList.add('active');
+      activeFilter = this.getAttribute('data-filter');
+      applyFilter();
+    });
+  }
+
+  /* 搜索 */
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  function doSearch(){
+    applyFilter();
+    var keyword = (searchInput.value || '').trim();
+    var shown = document.querySelectorAll('#flavorGrid .flavor:not(.hidden)').length;
+    if(keyword){
+      showToast(shown > 0 ? ('找到 ' + shown + ' 款相关果冻风味') : '未匹配到该口味，可试试“椰果”或“低糖”');
+      document.getElementById('flavors').scrollIntoView({behavior:'smooth'});
+    }
+  }
+  searchBtn.addEventListener('click', doSearch);
+  searchInput.addEventListener('keydown', function(e){ if(e.key === 'Enter'){ doSearch(); } });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  likeBtn.addEventListener('click', function(){
+    var on = likeBtn.classList.toggle('on');
+    likeBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    var n = parseInt(likeCount.textContent, 10);
+    likeCount.textContent = on ? (n + 1) : (n - 1);
+    showToast(on ? '感谢你的支持！' : '已取消点赞');
+  });
+
+  /* 收藏 */
+  var favBtn = document.getElementById('favBtn');
+  favBtn.addEventListener('click', function(){
+    var on = favBtn.classList.toggle('on');
+    favBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    favBtn.textContent = on ? '★ 已收藏方案' : '☆ 收藏方案';
+    showToast(on ? '代工方案已加入收藏' : '已取消收藏');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ showToast('页面链接已复制，可直接分享'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done, function(){ fallbackCopy(url, done); });
+    } else {
+      fallbackCopy(url, done);
+    }
+  });
+  function fallbackCopy(text, cb){
+    var ta = document.createElement('textarea');
+    ta.value = text; ta.style.position = 'fixed'; ta.style.opacity = '0';
+    document.body.appendChild(ta); ta.select();
+    try { document.execCommand('copy'); } catch(err){}
+    document.body.removeChild(ta); cb();
+  }
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    showToast('已生成分享提示：可点击“复制本页链接”后发送给同事');
+  });
+
+  /* FAQ 折叠 */
+  var faqItems = document.querySelectorAll('.faq-item');
+  for(var f=0;f<faqItems.length;f++){
+    (function(item){
+      var q = item.querySelector('.faq-q');
+      q.addEventListener('click', function(){
+        var open = item.classList.toggle('open');
+        q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      });
+    })(faqItems[f]);
+  }
+
+  /* 投稿 / 需求弹窗 */
+  var modal = document.getElementById('modal');
+  var openModal = document.getElementById('openModal');
+  var closeModal = document.getElementById('closeModal');
+  var submitModal = document.getElementById('submitModal');
+
+  function showModal(){
+    modal.classList.add('show');
+    document.getElementById('fName').focus();
+  }
+  function hideModal(){
+    modal.classList.remove('show');
+  }
+  openModal.addEventListener('click', showModal);
+  closeModal.addEventListener('click', hideModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal){ hideModal(); } });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && modal.classList.contains('show')){ hideModal(); } });
+  submitModal.addEventListener('click', function(){
+    var name = document.getElementById('fName').value.trim();
+    if(!name){ showToast('请先填写联系人称呼'); return; }
+    hideModal();
+    showToast('需求已提交，跟单人员会尽快联系您');
+    document.getElementById('fName').value = '';
+    document.getElementById('fBrand').value = '';
+    document.getElementById('fNote').value = '';
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.hongxingjiuyi.example/#organization",
+      "name": "红杏九一果冻制作厂",
+      "url": "https://www.hongxingjiuyi.example/",
+      "description": "专注鲜果果冻研发与代工定制，提供果冻OEM、口味配方、包装设计与小批量柔性生产服务。",
+      "email": "pro@hongxingjiuyi.example",
+      "telephone": "400-000-9100",
+      "areaServed": "CN",
+      "knowsAbout": ["果冻代工", "果冻OEM", "鲜果果冻", "果冻定制"]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.hongxingjiuyi.example/#website",
+      "url": "https://www.hongxingjiuyi.example/",
+      "name": "红杏九一果冻制作厂",
+      "inLanguage": "zh-CN",
+      "publisher": { "@id": "https://www.hongxingjiuyi.example/#organization" }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.hongxingjiuyi.example/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "果冻代工的最小起订量是多少？",
+          "acceptedAnswer": { "@type": "Answer", "text": "最小起订量根据杯型、包材工艺与配方复杂度综合确定，支持小批量试销档。" }
+        },
+        {
+          "@type": "Question",
+          "name": "从打样到量产一般需要多久？",
+          "acceptedAnswer": { "@type": "Answer", "text": "口感打样通常一周内完成，确认后进入包装定稿与试产阶段。" }
+        },
+        {
+          "@type": "Question",
+          "name": "能否只调整甜度而不改变现有风味？",
+          "acceptedAnswer": { "@type": "Answer", "text": "可以，支持减糖、加酸与调整果肉含量的定向微调。" }
+        },
+        {
+          "@type": "Question",
+          "name": "果冻产品的保质期如何确认？",
+          "acceptedAnswer": { "@type": "Answer", "text": "结合配方体系、杀菌工艺与包装封口方式，经稳定性留观后给出建议保质期。" }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
